@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Macondo&display=swap');
+
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+h1 {
+    color: rgb(255, 255, 255);
+    border: 1px solid rgb(77, 255, 0);
+    border-radius: 30px;
+    text-align: center;
+    background: black;
+    margin: 30px 150px 20px 80px;
+    padding-top: 30px;
+    padding-left: 50px;
+    padding-bottom: 80px;
+    font-family: "Macondo";
+
+}
+
+p {
+    font-size: 20px;
+    color: black;
+    text-align: justify;
+    word-spacing: 30px;
+    font-weight: bold;
+}
+
+.center {
+    text-align: center;
+    color: white;
+}
+
+.p1 {
+    text-align: justify;
+    color: yellow;
+}
+
+.p2 {
+    text-align: right;
+    color: blue;
+    background-color: brown;
+}
+
+.p3 {
+    text-align: left;
+    color: rgb(62, 49, 49);
+}
+
+.verde {
+    color: green;
+}
+
+.exemplo-bg-img {
+    height: 600px;
+    background-color: grey;
+    background-image: url("https://images.unsplash.com/photo-1551519642-3a26558be311?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cGFpc2FnZW0lMjBwYXJpc3xlbnwwfHwwfHx8MA%3D%3D");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.botao {
+    margin-left: 30%;
+    background: green;
+    color: white;
+    padding: 30px;
+    margin: 30px;
+    border-radius: 50px;
+    text-decoration: none;
+}
+
+.botao:hover {
+    background: rgb(255, 195, 99);
+}
+
+.teste10 {
+    max-width: 800px;
+    height: 150px;
+    background: cyan;
+}
+
+a.botao2 {
+    background: darkgreen;
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+    border: 5px solid goldenrod;
+    border-radius: 5px;
+
+}
+
+a.botao2:hover {
+    background: green;
+    padding: 12px;
+    border 4px;
+}
+
+a.botao3 {
+    background: rgb(152, 126, 177);
+    border: 5px;
+    color: white;
+    text-decoration: none;
+
+}
+
+a.botao3:hover {
+    color: red;
+    border: 5px solid rgb(173, 126, 126);
+}
